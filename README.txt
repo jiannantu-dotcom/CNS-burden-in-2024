@@ -1,12 +1,6 @@
 Brain and central nervous system cancer, 2024
 R analysis and plotting code for Figures 1-8
 
-RUNNING THE CODE
-Extract the complete folder and set the R working directory to this folder.
-Run source("Figure_1.R", encoding = "UTF-8"), replacing 1 with the desired
-figure number. Each script reads the included data/ folder and writes to output/.
-The scripts do not modify the input datasets or the submitted manuscript figures.
-
 Required R packages:
 ggplot2, dplyr, tidyr, patchwork, ggrepel, scales, maps, RColorBrewer,
 readxl, ragg, svglite.
