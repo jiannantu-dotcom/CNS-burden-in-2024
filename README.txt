@@ -21,8 +21,7 @@ Figure_4.R: associations between 2024 cancer rates and 2024 HDI values.
 Figure_5.R: age-range ASR (World) heatmaps, with the same row order in both panels.
 Figure_6.R: available annual incidence and mortality series in eight groups.
 Figure_7.R: official mortality EAPCs; also produces incidence EAPCs for Figure S2.
-Figure_8.R: global incidence and mortality under seven rate-change scenarios (panels A and B). Regional projections have been withdrawn.
-
+Figure_8.R: global incidence and mortality under seven rate-change scenarios (panels A and B). 
 
 PUBLIC RELEASE
 The authors plan to release the code, derived datasets, and reproduction instructions on GitHub upon publication. No public repository URL has yet been assigned. Reuse of original IARC/UNDP data remains subject to source terms.
